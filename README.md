@@ -199,7 +199,7 @@ Printed messages and many names in the code are in Indonesian.
 
 ## Code availability
 
-"The source code and experimental scripts supporting this study will be made available in the associated repository at [REPOSITORY URL]."
+"The source code and experimental scripts supporting this study will be made available in the associated repository at https://github.com/ABIDAH56/redbus-sentiment-analysis."
 
 [docs/data-availability.md](docs/data-availability.md) also gives the wording to use after publication.
 

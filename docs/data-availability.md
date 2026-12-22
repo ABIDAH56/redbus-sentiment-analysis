@@ -8,7 +8,7 @@
 
 Use this wording before the repository is published:
 
-"The source code and experimental scripts supporting this study will be made available in the associated repository at [REPOSITORY URL]."
+"The source code and experimental scripts supporting this study will be made available in the associated repository at https://github.com/ABIDAH56/redbus-sentiment-analysis."
 
 Use this wording after publication, and only once the repository URL exists:
 
