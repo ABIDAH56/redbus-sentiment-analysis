@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "To cite the code in this repository, use these metadata. They do not define the authorship of the associated journal article."
+type: software
+title: "Code for: Comparing Text Representations for Sentiment Classification of redBus App Reviews"
+authors:
+  - given-names: "Abidah Syujana"
+    family-names: "Putra"
+    affiliation: "Department of Informatics Engineering, Faculty of Intelligent Technology, Universitas Dian Nuswantoro, Semarang, Indonesia"
+keywords:
+  - "sentiment analysis"
+  - "Naive Bayes"
+  - "support vector machine"
+  - "word embedding"
+  - "IndoBERT"

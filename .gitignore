@@ -1,0 +1,26 @@
+# Runtime data (never shipped; default location is <repo>/data)
+data/
+
+# Model and embedding artifacts
+*.npy
+*.joblib
+*.model
+*.xlsx
+
+# Python and notebook caches
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Internal reports, backups and logs
+*_REPORT.md
+*.bak
+*.orig
+*~
+*.log
+.env
+
+# Model weights
+*.pt
+*.bin
+*.safetensors

@@ -1,0 +1,28 @@
+representation,classifier,true_label,pred_negative,pred_neutral,pred_positive
+TF-IDF Unigram,MultinomialNB,Negative,628,0,87
+TF-IDF Unigram,MultinomialNB,Neutral,74,0,47
+TF-IDF Unigram,MultinomialNB,Positive,109,0,1493
+Word2Vec,MultinomialNB,Negative,591,0,124
+Word2Vec,MultinomialNB,Neutral,73,0,48
+Word2Vec,MultinomialNB,Positive,169,0,1433
+FastText,MultinomialNB,Negative,568,0,147
+FastText,MultinomialNB,Neutral,66,0,55
+FastText,MultinomialNB,Positive,143,0,1459
+IndoBERT,MultinomialNB,Negative,613,10,92
+IndoBERT,MultinomialNB,Neutral,86,4,31
+IndoBERT,MultinomialNB,Positive,422,22,1158
+TF-IDF Unigram,LinearSVC,Negative,625,7,83
+TF-IDF Unigram,LinearSVC,Neutral,59,8,54
+TF-IDF Unigram,LinearSVC,Positive,92,16,1494
+Word2Vec,LinearSVC,Negative,599,0,116
+Word2Vec,LinearSVC,Neutral,69,0,52
+Word2Vec,LinearSVC,Positive,135,2,1465
+FastText,LinearSVC,Negative,589,0,126
+FastText,LinearSVC,Neutral,66,0,55
+FastText,LinearSVC,Positive,139,0,1463
+IndoBERT,LinearSVC,Negative,612,25,78
+IndoBERT,LinearSVC,Neutral,48,15,58
+IndoBERT,LinearSVC,Positive,91,21,1490
+IndoBERT,Fine-tuning,Negative,649,29,37
+IndoBERT,Fine-tuning,Neutral,64,12,45
+IndoBERT,Fine-tuning,Positive,71,22,1509

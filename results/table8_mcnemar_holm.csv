@@ -1,0 +1,8 @@
+pair,family,model_1,model_2,only_model_1_correct,only_model_2_correct,p_exact,p_holm_family,p_holm_k7,significant
+a,initial (k=4),TF-IDF Unigram + MultinomialNB,TF-IDF Unigram + LinearSVC,64,70,0.6659501639012324,0.6659501639012324,0.6659501639012324,False
+b,initial (k=4),TF-IDF Unigram + LinearSVC,Word2Vec + LinearSVC,140,77,2.268486950167153e-05,9.073947800668613e-05,0.00013610921701002918,True
+c,initial (k=4),IndoBERT + LinearSVC,IndoBERT + Fine-tuning,54,107,3.580411441223366e-05,0.00010741234323670098,0.0001790205720611683,True
+d,initial (k=4),IndoBERT + Fine-tuning,TF-IDF Unigram + LinearSVC,101,58,0.000811346632047671,0.001622693264095342,0.002434039896143013,True
+e,additional (k=3),Word2Vec + MultinomialNB,Word2Vec + LinearSVC,27,67,4.496432091968554e-05,8.992864183937108e-05,0.00017985728367874215,True
+f,additional (k=3),FastText + MultinomialNB,FastText + LinearSVC,16,41,0.001263559472435463,0.001263559472435463,0.002527118944870926,True
+g,additional (k=3),IndoBERT + MultinomialNB,IndoBERT + LinearSVC,105,447,3.324964108060351e-51,9.974892324181052e-51,2.3274748756422453e-50,True
