@@ -12,4 +12,4 @@ Use this wording before the repository is published:
 
 Use this wording after publication, and only once the repository URL exists:
 
-"The source code and experimental scripts supporting this study are available in the associated repository at [REPOSITORY URL]."
+"The source code and experimental scripts supporting this study are available in the associated repository at https://github.com/ABIDAH56/redbus-sentiment-analysis."
